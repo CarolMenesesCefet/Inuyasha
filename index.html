@@ -49,7 +49,7 @@
 	
 	<audio id="somEntrar" src="audio/inuyasha-chime.mp3" preload="auto"></audio>
 	
-	<audio id="musica_fundo" src="audio/musica-fundo.mp3" preload="auto"></audio>
+	<audio id="musica_fundo" src="audio/musica-fundo.mp3" preload="auto" loop></audio>
 	
 	
 	
@@ -69,9 +69,11 @@
 			<a href="#secao2">PERSONAGENS</a>
 			<a href="#secao3">HISTÓRIA</a>
 			<a href="#secao4">GALERIA</a>
-			<a href="#secao5">MUSICAS</a>
+			<a href="#secao5">VÍDEOS</a>
 		
 		</div>
+		
+		 <img class="icon_musica_fundo" id="icon_musica_fundo" src="img/musica_ligada.png">
 	
 	</div>
 
@@ -96,7 +98,7 @@
 			
 			</div>
 			
-			<div class= "fundo-persona">
+			<div class= "fundo-persona" id="fundo-persona">
 			
 				<div class= "flexbox-row">
 				
@@ -133,7 +135,7 @@
 		
 		<div class=" secao">
 		
-			<div class="flexbox-row div-titulos-secao" id="secao2"> 
+			<div class="flexbox-row div-titulos-secao" id="secao3"> 
 			
 				<div class="estrela-borda estrela-esquerda">
 					<div class="estrela-dentro"></div>
@@ -145,9 +147,38 @@
 			
 			</div>
 			
-			<div class= "fundo-persona">
+			<div class= "fundo_historia" >
 			
-			
+			<br>
+				<div class="seta-personagem" id="historia-previous">
+					
+					<img src="img/previous.png">
+					
+				</div>
+					
+					
+				<div class="pergaminho-container" id="pergaminho-container">
+				  <div class="rolo-pergaminho topo"></div>
+				  
+				  <div class="papel-wrapper">
+					<div class="papel-velho">
+					
+					 <h2 id="titulo_historia">Vamos conhecer essa história?</h2>
+					  <img id="img_historia" src="img/historia_capa.png">
+					 
+					  <p id="conteudo_historia"></p>
+					</div>
+				  </div>
+
+				  <div class="rolo-pergaminho base"></div>
+				</div>
+				
+				<div class="seta-personagem" id="historia-next">
+					
+					<img src="img/next.png">
+					
+				</div>
+
 					
 			</div>
 			
@@ -156,7 +187,7 @@
 		
 		<div class=" secao">
 		
-			<div class="flexbox-row div-titulos-secao" id="secao2"> 
+			<div class="flexbox-row div-titulos-secao" id="secao4"> 
 			
 				<div class="estrela-borda estrela-esquerda">
 					<div class="estrela-dentro"></div>
@@ -167,7 +198,238 @@
 				</div>
 			
 			</div>
+			
+			<center>
+			<div class="fundo_muralFotos">
+			<div class="mural_fotos">
+			
+				<img src="img/photo1.gif" class="polaroid">
+				<img src="img/photo2.gif" class="polaroid">
+				<img src="img/photo3.gif" class="polaroid">
+				<img src="img/photo4.gif" class="polaroid">
+				<img src="img/photo5.gif" class="polaroid">
+				<img src="img/photo6.gif" class="polaroid">
+				<img src="img/photo7.gif" class="polaroid">
+				<img src="img/photo8.gif" class="polaroid">
+				<img src="img/photo9.gif" class="polaroid">
+				<img src="img/photo10.gif" class="polaroid">
+				<img src="img/photo11.gif" class="polaroid">
+				<img src="img/photo12.gif" class="polaroid">
+			
+			
+			</div>
+			</div>
+			</center>
+			
+			
+		</div>
+		
+		
+		<div class=" secao">
+		
+			<div class="flexbox-row div-titulos-secao" id="secao5"> 
+			
+				<div class="estrela-borda estrela-esquerda">
+					<div class="estrela-dentro"></div>
+				</div>
+				<h1>Videos</h1>
+				<div class="estrela-borda estrela-direita">
+					<div class="estrela-dentro"></div>
+				</div>
+			
+			</div>
+			
+			<div class= "fundo_videos" >
+				<div class="seta-personagem" id="video-previous">
+					
+						<img src="img/previous.png">
+					
+				</div>
+				<div class= "moldura_videos" >
+			
+					<div class="tela_videos">
+						<video src="img/abertura1.mp4" type="video/mp4" id="video-tv" controls>
+								<br><br> <h1 style="color:white;"> aaaa</h1>
+						</video>
+					</div>
+					
+				</div>
+				
+				<div class="seta-personagem" id="video-next">
+					
+						<img src="img/next.png">
+					
+				</div>
+			
+					
+			</div>
+			
+			
+		</div>
+		
+		
+		<div class=" secao">
+		
+			<div class="flexbox-row div-titulos-secao" id="secao2"> 
+			
+				<div class="estrela-borda estrela-esquerda">
+					<div class="estrela-dentro"></div>
+				</div>
+				<h1>Outros personagens</h1>
+				<div class="estrela-borda estrela-direita">
+					<div class="estrela-dentro"></div>
+				</div>
+			
+			</div>
+			
+			<div class= "fundo_cards" >
+			
+			
+				<center>
+				
+				<div class="mural_fotos">
+						
+					<div class="the-card">
+					
+						<div class="frente-card">
+							<img src="img/sesshomaru1.png">
+							
+						</div>
+						<div class="tras-card">
+						
+							<h3>Sesshomaru</h3>
+							<p>Meio-irmão mais velho de Inuyasha. É um Youkai completo.</p>
+							
+						</div>
+					
+					</div>
+						
+					<div class="the-card">
+					
+						<div class="frente-card">
+						
+							<img src="img/rin1.png">
+						</div>
+						<div class="tras-card">
+							<h3>Rin</h3>
+							<p>Uma menina orfã resgatada por Sesshomaru.</p>
+						</div>
+					
+					</div>
 
+					<div class="the-card">
+					
+						<div class="frente-card">
+						
+							<img src="img/kaede1.png">
+							
+						</div>
+						<div class="tras-card">
+							<h3>Kaede</h3>
+							<p>Irmã mais nova de Kikyou.</p>
+						</div>
+					
+					</div>
+					
+					<div class="the-card">
+					
+						<div class="frente-card">
+							<img src="img/koga1.png">
+							
+						</div>
+						<div class="tras-card">
+						
+							<h3>Koga</h3>
+							<p>Um príncipe da tribo dos Youkais Lobo.</p>
+							
+						</div>
+					
+					</div>
+						
+					<div class="the-card">
+					
+						<div class="frente-card">
+						
+							<img src="img/kohaku1.png">
+						</div>
+						<div class="tras-card">
+							<h3>Kohaku</h3>
+							<p>Irnão mais novo de Sango.</p>
+						</div>
+					
+					</div>
+
+					<div class="the-card">
+					
+						<div class="frente-card">
+						
+							<img src="img/miyouga1.png">
+							
+						</div>
+						<div class="tras-card">
+							<h3>Miyouga</h3>
+							<p>Uma pulga youkai que ajuda a turma de Inuyasha.</p>
+						</div>
+					
+					</div>
+					
+					<div class="the-card">
+					
+						<div class="frente-card">
+							<img src="img/naraki1.png">
+							
+						</div>
+						<div class="tras-card">
+						
+							<h3>Naraki</h3>
+							<p>Principal vilão da narrativa. Detesta Inuyasha e Kikyou.</p>
+							
+						</div>
+					
+					</div>
+						
+					<div class="the-card">
+					
+						<div class="frente-card">
+						
+							<img src="img/kagura1.png">
+						</div>
+						<div class="tras-card">
+							<h3>Kagura</h3>
+							<p>Youkai criada a partir de Naraki.</p>
+						</div>
+					
+					</div>
+
+					
+				
+						
+				
+				</div>
+				
+				
+					
+			</div>
+			
+			
+		</div>
+		
+		
+		<div class="footer  secao flexbox-coluna">
+			
+			
+			
+			<h2> @CM GameProject</h2>
+			<h3> Este site não tem fins comerciais, seu único objetivo é homenagear a série ficcional</h3>
+			<h3> Todos os direitos reservados à criadora Rumiko Takahashi e à editora Viz Media.</h3> <br>
+			<h3>Estes personagens ficcionais não me pertencem.</h3>
+			<br>
+			<h3>Itens licenciados mediante créditos:</h3>
+			<ul>
+			<li><h3><a href="https://www.flaticon.com/br/icones-gratis/musica-e-multimidia" title="música e multimídia ícones">Música e multimídia ícones criados por Darius Dan - Flaticon</a></h3></li>
+			<li><h3><a href="https://www.flaticon.com/br/icones-gratis/musica-e-multimidia" title="música e multimídia ícones">Música e multimídia ícones criados por Darius Dan - Flaticon</a></h3></li>
+			
+			</ul>
 			
 			
 		</div>
@@ -192,6 +454,7 @@
 	
 	const somEntrar = document.getElementById('somEntrar');
 	const musicaFundo = document.getElementById('musica_fundo');
+	
 		
 	
 	closeModal.addEventListener('click', (e) => {
@@ -235,6 +498,8 @@
 	let nome = "";
 	let descricao = "";
 	
+	let fundo_persona = document.getElementById('fundo-persona');
+	
 	persona_next.addEventListener('click', (e) => {
 	
 		persona.classList.add('passa-esquerda-out');
@@ -246,36 +511,42 @@
 			persona_img ="url('img/inuyasha.png')";
 			nome = "Inuyasha";
 			descricao = "É o protagonista do anime de mesmo nome. InuYasha é o filho do grande youkai general canino (Dai-Youkai Inu Taisho), com a princesa feudal Izayoi. Pelo fato de ser meio-youkai, ele é desprezado por seu meio-irmão Sesshomaru, que é um youkai puro. Seu desejo inicial é o de se tornar um Youkai completo utilizando a Shikon no tama (Joia de Quatro Almas) e assim subir na hierarquia youkai não sendo mais caçado ou incomodado. Suas pretensões começam a mudar ao conhecer a humana Kikyou, a sacerdotisa que protege a joia e, posteriormente, alteram-se mais ainda através da convivência com Agome (reencarnação de Kikyou).";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(235, 112, 96, 0.9) 10%,rgba(235, 112, 96, 0.9) 90%), url('img/flores.jpg')";
 		
 		}else if(cont_persona == 2){
 		
 			persona_img = "url('img/agome.png')";
 			nome = "Agome Higurashi";
 			descricao = "Agome Higurashi é uma jovem que nasceu no Japão atual. Ela é a reencarnação da Sacerdotisa Kikyou, que viveu 500 anos antes. Por conta da reencarnação, Agome nasceu com a Jóia de Quatro Almas dentro de seu corpo, só descobrindo o fato no dia do seu aniversário de quinze anos, quando uma Youkai invade a era atual através do Poço-come-ossos do templo Higurashi e a leva para o Japão Feudal. Lá, ela conhece Inuyasha e a Shikon no tama é partida, assim ambos são encarregados de recuperar os fragmentos da Joia.";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(21, 161, 77, 0.9) 10%,rgba(21, 161, 77, 0.9) 90%), url('img/flores.jpg')";
 			
 		}else if(cont_persona == 3){
 		
 			persona_img = "url('img/miroki.png')";	
 			nome = "Mirok";
 			descricao = "Mirok é um monge da era feudal que carrega consigo a maldição do Buraco do Vento. Esta maldição é passada de geração em geração após ter sido lançada por Narak, fazendo com que o hospedeiro carregue em sua mão direita um buraco capaz de absorver qualquer coisa. Ele acaba se unindo ao grupo de Inuyasha após identificarem um objetivo comum: derrotar Narak. Com o tempo, Mirok prova ser um sujeito corajoso e fiel aos seus amigos, embora ainda enfrente problemas em ser completamente honesto com aldeões e mulheres, já que também é conhecido por falsos exorcismos e um aspecto (pretensamente) mulherengo.";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(75, 30, 158, 0.9) 10%,rgba(75, 30, 158, 0.9) 90%), url('img/flores.jpg')";
 			
 		}else if(cont_persona == 4){
 		
 			persona_img = "url('img/sango.png')";
 			nome =  "Sango";
 			descricao = "Sango é uma jovem exterminadora de Youkais, tendo sido treinada pela sua família e membros de sua aldeia. Ela é uma jovem honesta e determinada que fora enganada por Narak após um falso contrato pedido por este, que resultou no extermínio de sua aldeia e a quase morte de seu irmão, Kohaku. Após o esclarecimento dos fatos, Sango acaba unindo-se ao grupo de Inuyasha pelo objetivo comum de derrotar Narak. Ela quase sempre está acompanhada por Kirara, uma gata Youkai e seu animal de estimação desde criança.";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(181, 27, 153, 0.9) 10%,rgba(181, 27, 153, 0.9) 90%), url('img/flores.jpg')";
 			
 		}else if(cont_persona == 5){
 			
 			persona_img = "url('img/shippo.png')";
 			nome = "Shippo";
 			descricao = "Shippo é um pequeno Youkai raposa, ainda em idade infantil. Ele encontra Inuyasha ao tentar roubar os fragmentos da Joia para usá-los em uma vingança contra os irmãos Youkai Manten e Hiten, que mataram seu pai. Inuyasha e Agome ajudam Shippo, vingando a morte de seu pai e o pequeno Youkai passa a integrar o grupo. Com o tempo desenvolve uma amizade baseada em implicâncias com Inuyasha, além de passar muito tempo com Kirara.";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(20, 150, 148, 0.9) 10%,rgba(20, 150, 148, 0.9) 90%), url('img/flores.jpg')";
 			
 		}else if(cont_persona == 6){
 		
 			persona_img = "url('img/kirara.png')";
 			nome = "Kirara";
 			descricao = "Kirara é gata Youkai de Sango. Ela possui a habilidade de transitar entre a forma felina e a forma Youkai, nesta última apresenta presas longas, tamanho de grande porte, habilidade de voar e resistência ao fogo. Kirara é extremamente leal e ajuda o grupo diversas vezes.";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(135, 129, 45, 0.9) 10%,rgba(135, 129, 45, 0.9) 90%), url('img/flores.jpg')";
 			
 		}else if(cont_persona == 7){
 		
@@ -283,6 +554,7 @@
 			persona_img = "url('img/kikyo.png')";
 			nome = "Kikyou";
 			descricao = "Kikyou é uma jovem sacerdotisa que viveu no Japão feudal e faleceu graças ao desejo e inveja de Narak. Kikyou era responsável por proteger a Shikon no Tama, a joia almejada pelos Youkais para aumentar o seu poder maligno. Por conta de sua responsabilidade, Kikyou mantinha uma postura fria e centrada, exterminando os Youkais que se aproximavam do vilarejo. Entretanto, o mesmo não acontece quando conhece Inuyasha, um meio-youkai por quem desenvolve sentimentos... Posteriormente, Kikyou é ressuscitada, passando a coletar almas de jovens recém falecidas para manter vivo seu corpo vazio de barro e ossos.";
+			fundo_persona.style.backgroundImage = "radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(59, 95, 168, 0.9) 10%,rgba(59, 95, 168, 0.9) 90%), url('img/flores.jpg')";
 		
 		}
 
@@ -305,7 +577,8 @@
 			persona_img ="url('img/inuyasha.png')";
 			nome = "Inuyasha";
 			descricao = "É o protagonista do anime de mesmo nome. InuYasha é o filho do grande youkai general canino (Dai-Youkai Inu Taisho), com a princesa feudal Izayoi. Pelo fato de ser meio-youkai, ele é desprezado por seu meio-irmão Sesshomaru, que é um youkai puro. Seu desejo inicial é o de se tornar um Youkai completo utilizando a Shikon no tama (Joia de Quatro Almas) e assim subir na hierarquia youkai não sendo mais caçado ou incomodado. Suas pretensões começam a mudar ao conhecer a humana Kikyou, a sacerdotisa que protege a joia e, posteriormente, alteram-se mais ainda através da convivência com Agome (reencarnação de Kikyou).";
-		
+			fundo_persona.style.backgroundImage = "background-image: radial-gradient(circle, transparent 70%, white 100%), linear-gradient(to left,rgba(235, 112, 96, 0.9) 10%,rgba(235, 112, 96, 0.9) 90%), url('img/flores.jpg');"
+			
 		}else if(cont_persona == 2){
 		
 			persona_img = "url('img/agome.png')";
@@ -351,5 +624,285 @@
 			persona_descricao.innerHTML = descricao;
 			}, 1000);
 	})
+	
+	
+	let icon_musica_fundo = document.getElementById('icon_musica_fundo');
+	
+	
+	icon_musica_fundo.addEventListener('click', (e) => {
+	
+		if (musicaFundo && !musicaFundo.paused){
+		
+			icon_musica_fundo.src = 'img/musica_desligada.png';
+			musicaFundo.pause();
+		}else {
+		
+			icon_musica_fundo.src = 'img/musica_ligada.png';
+			musicaFundo.play();
+		}
+		
+	})
+	
+	
+	let video_previous = document.getElementById('video-previous');
+	let video_next = document.getElementById('video-next');
+	let video_tv = document.getElementById('video-tv');
+	let cont_video = 1;
+	
+	video_next.addEventListener('click', (e) => {
+	
+	
+		video_tv.classList.remove('tv-on');
+		video_tv.classList.add('tv-off');
+		
+		setTimeout(() => {
+		
+		if(cont_video >= 1 && cont_video < 7){ cont_video += 1; if(cont_video == 7) {cont_video = 1;}console.log(cont_video)}
+		
+		if (cont_video == 1){
+		
+			video_tv.src = "img/abertura1.mp4";
+		
+		}else if(cont_video == 2){
+		
+			video_tv.src = "img/abertura2.mp4";
+			
+		}else if(cont_video == 3){
+		
+			video_tv.src = "img/abertura3.mp4";
+			
+		}else if(cont_video == 4){
+		
+			video_tv.src = "img/abertura4.mp4";
+			
+		}else if(cont_video == 5){
+			
+			video_tv.src = "img/abertura5.mp4";
+		
+		}else if(cont_video == 6){
+		
+			video_tv.src = "img/abertura6.mp4";
+			
+		}
+		
+		video_tv.classList.add('tv-on');}, 500);
+	
+	});
+	
+	video_previous.addEventListener('click', (e) => {
+	
+		video_tv.classList.remove('tv-on');
+		video_tv.classList.add('tv-off');
+		
+		setTimeout(() => {
+		
+		if(cont_video >= 1 && cont_video < 7){ cont_video -= 1; if(cont_video == 0) {cont_video = 6;}console.log(cont_video)}
+		
+		if (cont_video == 1){
+		
+			video_tv.src = "img/abertura1.mp4";
+		
+		}else if(cont_video == 2){
+		
+			video_tv.src = "img/abertura2.mp4";
+			
+		}else if(cont_video == 3){
+		
+			video_tv.src = "img/abertura3.mp4";
+			
+		}else if(cont_video == 4){
+		
+			video_tv.src = "img/abertura4.mp4";
+			
+		}else if(cont_video == 5){
+			
+			video_tv.src = "img/abertura5.mp4";
+		
+		}else if(cont_video == 6){
+		
+			video_tv.src = "img/abertura6.mp4";
+			
+		}
+	
+		video_tv.classList.add('tv-on');}, 500);
+	
+	});
+	
+	
+	
+	
+	
+	
+	let historia_previous = document.getElementById('historia-previous');
+	let historia_next = document.getElementById('historia-next');
+	let pergaminho = document.getElementById('pergaminho-container');
+	let historia_titulo = document.getElementById('titulo_historia');
+	let historia_conteudo = document.getElementById('conteudo_historia')
+	let img_historia = document.getElementById('img_historia');
+	let cont_historia = 1;
+	
+	if(cont_historia == 1){
+	
+		historia_previous.style.opacity = "0";
+	
+	}
+	
+	historia_next.addEventListener('click', (e) => {
+	
+		pergaminho.classList.add('fechado');
+		historia_previous.style.opacity = "1";
+		
+		setTimeout(() => {
+		
+		if(cont_historia >= 1 && cont_historia < 11){ cont_historia += 1; if(cont_historia == 10) {cont_historia = 1;}console.log(cont_historia)}
+		
+		if (cont_historia == 1){
+		
+			img_historia.src = "img/historia_capa.png";
+			historia_titulo.innerHTML = "Vamos conhecer essa história?";
+			historia_conteudo.innerHTML = "";
+		
+		}else if(cont_historia == 2){
+		
+			img_historia.src = "img/historia1.gif";
+			historia_titulo.innerHTML = "O começo: na Era Feudal";
+			historia_conteudo.innerHTML = "Tudo começa há 500 anos, na era do Japão Feudal.";
+			
+		}else if(cont_historia == 3){
+		
+			img_historia.src = "img/historia2.gif";
+			historia_titulo.innerHTML = "A Shikon no tama";
+			historia_conteudo.innerHTML = "Inuyasha estava em busca da Shikon no Tama, uma joia mágica cobiçada pelos youkais para fortalecerem seu poder. <br> Seu desejo era se tornar um Youkai completo."
+			
+		}else if(cont_historia == 4){
+		
+			img_historia.src = "img/historia3.gif";
+			historia_titulo.innerHTML = "A morte de Kikyou";
+			historia_conteudo.innerHTML = "A joia era protegida pela sacerdotisa Kikyou, que é forçada a selar Inuyasha por acreditar que ele atacou seu vilarejo. <br> Kikyou fica gravemente ferida no ataque e como último desejo pede que a joia seja cremada junto com seu corpo, retirando-a do mundo humano e do alcance dos youkais."
+			
+			
+		}else if(cont_historia == 5){
+			
+			img_historia.src = "img/historia4.gif";
+			historia_titulo.innerHTML = ""
+			historia_conteudo.innerHTML = " 50 anos depois o meio-youkai permanece selado à Árvore Sagrada.<br> A flecha que o prendia só poderia ser retirada por quem a disparou, e Kikyou havia morrido...<br> Logo, Inuyasha não mais acordaria."
+			
+		
+		}else if(cont_historia == 6){
+		
+			img_historia.src = "img/historia5.gif";
+			historia_titulo.innerHTML = "A Era Moderna"
+			historia_conteudo.innerHTML = "Agora, 500 anos depois, a jovem Agome Higurashi vive uma vida comum. <br> Ela vai à escola, tem amigos, está sempre estudando... <br> A única diferença é que sua família é responsável por tomar conta de um antigo templo..."
+			
+			
+		}
+		else if(cont_historia == 7){
+		
+			img_historia.src = "img/historia6.gif";
+			historia_titulo.innerHTML = "";
+			historia_conteudo.innerHTML = "Agome é atacada por uma Youkai ao passar perto do antigo poço do templo, sendo puxada para o seu interior. <br> Do outro lado, Agome se percebe no Japão de 500 atrás. <br> No decorrer dos eventos, ela rompe o selo de Inuyasha, descobre-se que ela é a reencarnação de Kikyou e que carregava a joia dentro de si."
+			
+			
+		}
+		else if(cont_historia == 8){
+		
+			img_historia.src = "img/historia7.gif";
+			historia_titulo.innerHTML = "";
+			historia_conteudo.innerHTML = "A shikon no Tama acaba sendo quebrada em diversos fragmentos que se espalham pelas terras. <br> Agora, Inuyasha e Agome são responáveis por recuperar os fragmentos da joia, devendo trabalhar juntos para isso. <br> Espera, já acabou? Nãão...mas o resto da história você pode acompanhar assistindo InuYasha!"
+			
+			
+		}
+		else if(cont_historia == 9){
+		
+			img_historia.src = "img/historia8.gif";
+			historia_titulo.innerHTML = "";
+			historia_conteudo.innerHTML = "";
+			
+			
+		}
+		
+		pergaminho.classList.remove('fechado');}, 1000);
+	
+	});
+	
+	
+	historia_previous.addEventListener('click', (e) => {
+	
+		pergaminho.classList.add('fechado');
+		
+		
+		setTimeout(() => {
+		
+		if(cont_historia >= 1 && cont_historia < 11){ cont_historia -= 1; if(cont_historia == 0) {cont_historia = 9;}console.log(cont_historia)}
+		
+		if (cont_historia == 1){
+		
+			img_historia.src = "img/historia_capa.png";
+			historia_titulo.innerHTML = "Vamos conhecer essa história?";
+			historia_conteudo.innerHTML = "";
+		
+		}else if(cont_historia == 2){
+		
+			img_historia.src = "img/historia1.gif";
+			historia_titulo.innerHTML = "O começo: na Era Feudal";
+			historia_conteudo.innerHTML = "Tudo começa há 500 anos, na era do Japão Feudal.";
+			
+		}else if(cont_historia == 3){
+		
+			img_historia.src = "img/historia2.gif";
+			historia_titulo.innerHTML = "A Shikon no tama";
+			historia_conteudo.innerHTML = "Inuyasha estava em busca da Shikon no Tama, uma joia mágica cobiçada pelos youkais para fortalecerem seu poder. <br> Seu desejo era se tornar um Youkai completo."
+			
+		}else if(cont_historia == 4){
+		
+			img_historia.src = "img/historia3.gif";
+			historia_titulo.innerHTML = "A morte de Kikyou";
+			historia_conteudo.innerHTML = "A joia era protegida pela sacerdotisa Kikyou, que é forçada a selar Inuyasha por acreditar que ele atacou seu vilarejo. <br> Kikyou fica gravemente ferida no ataque e como último desejo pede que a joia seja cremada junto com seu corpo, retirando-a do mundo humano e do alcance dos youkais."
+			
+			
+		}else if(cont_historia == 5){
+			
+			img_historia.src = "img/historia4.gif";
+			historia_titulo.innerHTML = ""
+			historia_conteudo.innerHTML = " 50 anos depois o meio-youkai permanece selado à Árvore Sagrada.<br> A flecha que o prendia só poderia ser retirada por quem a disparou, e Kikyou havia morrido...<br> Logo, Inuyasha não mais acordaria."
+			
+		
+		}else if(cont_historia == 6){
+		
+			img_historia.src = "img/historia5.gif";
+			historia_titulo.innerHTML = "A Era Moderna";
+			historia_conteudo.innerHTML = "Agora, 500 anos depois, a jovem Agome Higurashi vive uma vida comum. <br> Ela vai à escola, tem amigos, está sempre estudando... <br> A única diferença é que sua família é responsável por tomar conta de um antigo templo..."
+			
+			
+		}
+		else if(cont_historia == 7){
+		
+			img_historia.src = "img/historia6.gif";
+			historia_titulo.innerHTML = "";
+			historia_conteudo.innerHTML = "Agome é atacada por uma Youkai ao passar perto do antigo poço do templo, sendo puxada para o seu interior. <br> Do outro lado, Agome se percebe no Japão de 500 atrás. <br> No decorrer dos eventos, ela rompe o selo de Inuyasha, descobre-se que ela é a reencarnação de Kikyou e que carregava a joia dentro de si."
+			
+			
+		}
+		else if(cont_historia == 8){
+		
+			img_historia.src = "img/historia7.gif";
+			historia_titulo.innerHTML = "";
+			historia_conteudo.innerHTML = "A shikon no Tama acaba sendo quebrada em diversos fragmentos que se espalham pelas terras. <br> Agora, Inuyasha e Agome são responáveis por recuperar os fragmentos da joia, devendo trabalhar juntos para isso. <br> Espera, já acabou? Nãão...mas o resto da história você pode acompanhar assistindo InuYasha!"
+			
+			
+		}
+		else if(cont_historia == 9){
+		
+			img_historia.src = "img/historia8.gif";
+			historia_titulo.innerHTML = "";
+			historia_conteudo.innerHTML = "";
+			
+			
+		}
+		
+		pergaminho.classList.remove('fechado');}, 1000);
+	
+	});
+	
 
 </script>
